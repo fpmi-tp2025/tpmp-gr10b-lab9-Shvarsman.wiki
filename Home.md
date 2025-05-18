@@ -8,4 +8,4 @@
 - [Диаграмма файлов приложения](diagrams)
 - [Дополнительная спецификация](Additional)
 - [Схема базы данных](ER)
-- [Презентация проекта](Prezentasion)
+- [Презентация проекта](https://www.canva.com/design/DAGn0AQ73rk/bnnmRX3Vt_PcplLQ5srHHQ/view?utm_content=DAGn0AQ73rk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h24d36b9771)
